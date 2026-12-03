@@ -1,0 +1,1 @@
+const t=["Cash","UPI","Bank Transfer","Other","Cash+UPI"],a=["Cash","UPI","Bank Transfer","Other","Cash+UPI","Cheque","Online"],r=e=>e==="Cash+UPI"?"Cash + UPI":e,i=e=>/upi/i.test(String(e||"")),P=e=>{if(!Array.isArray(e))return[...t];const n=[...new Set(e.map(s=>String(s??"").trim()).filter(s=>a.includes(s)))];return n.length?n:[...t]};export{t as D,a as S,r as f,P as n,i as p};
